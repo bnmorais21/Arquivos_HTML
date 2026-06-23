@@ -1,2 +1,2 @@
-# Arquivos_HTML
-Repositório voltada a arquivos com extensão .html
+# Comparativo_Contratos
+Repositório da análise de contartos da efeito empreendedor.
