@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Tabela Comparativa — Contratos Efeito Empreendedor 2026</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f6fa;
+    color: #1a1a2e;
+    font-size: 13px;
+    padding: 32px 24px;
+  }
+  h1 {
+    font-size: 19px;
+    font-weight: 800;
+    color: #1a1a2e;
+    margin-bottom: 4px;
+  }
+  .subtitle {
+    color: #6b7280;
+    font-size: 12px;
+    margin-bottom: 28px;
+  }
+
+  /* Legend */
+  .legend {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 22px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: #374151;
+  }
+  .chip {
+    display: inline-block;
+    padding: 2px 9px;
+    border-radius: 99px;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .chip-igual  { background: #e0e7ff; color: #3730a3; }
+  .chip-dif    { background: #fef3c7; color: #92400e; }
+  .chip-novo   { background: #d1fae5; color: #065f46; }
+  .chip-alerta { background: #fee2e2; color: #991b1b; }
+
+  /* Table */
+  .wrap { overflow-x: auto; border-radius: 12px; border: 1px solid #e5e7eb; box-shadow: 0 1px 6px rgba(0,0,0,.06); }
+  table { width: 100%; border-collapse: collapse; min-width: 760px; }
+
+  thead tr th {
+    padding: 12px 14px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+    border-bottom: 2px solid #e5e7eb;
+    background: #f9fafb;
+    text-align: left;
+    white-space: nowrap;
+  }
+  th.th-clausula { width: 18%; color: #374151; }
+  th.th-aspecto  { width: 20%; color: #374151; }
+  th.th-vf       { width: 24%; color: #2563eb; }
+  th.th-resp     { width: 24%; color: #b45309; }
+  th.th-status   { width: 14%; color: #374151; text-align: center; }
+
+  /* section header rows */
+  tr.section-row td {
+    background: #1e3a5f;
+    color: #fff;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 8px 14px;
+    letter-spacing: .03em;
+  }
+
+  tbody tr:not(.section-row) td {
+    padding: 10px 14px;
+    border-bottom: 1px solid #f3f4f6;
+    vertical-align: top;
+    line-height: 1.55;
+  }
+  tbody tr:not(.section-row):last-child td { border-bottom: none; }
+  tbody tr:not(.section-row):hover td { background: #fafbff; }
+
+  td.td-clausula {
+    font-weight: 700;
+    color: #374151;
+    font-size: 12px;
+  }
+  td.td-aspecto { color: #4b5563; }
+
+  td.td-vf   { background: #f0f6ff; }
+  td.td-resp { background: #fffbf0; }
+
+  td.td-status { text-align: center; vertical-align: middle; }
+
+  .val-igual  { color: #374151; }
+  .val-novo   { color: #059669; font-weight: 600; }
+  .val-dif    { color: #b45309; font-weight: 600; }
+  .val-alerta { color: #dc2626; font-weight: 600; }
+  .val-neutro { color: #6b7280; font-style: italic; }
+
+  em { font-style: italic; color: #9ca3af; font-size: 11px; }
+
+  /* Footer note */
+  .foot {
+    margin-top: 20px;
+    font-size: 11px;
+    color: #9ca3af;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<h1>📋 Tabela Comparativa de Contratos — Efeito Empreendedor 2026</h1>
+<p class="subtitle">Versão Final (VF) &times; Resposta Bruno Morais &nbsp;|&nbsp; Todos os pontos cláusula a cláusula</p>
+
+<div class="legend">
+  <div class="legend-item"><span class="chip chip-igual">IGUAL</span> Sem alteração</div>
+  <div class="legend-item"><span class="chip chip-dif">ALTERADO</span> Redação ou valor diferente</div>
+  <div class="legend-item"><span class="chip chip-novo">NOVO</span> Existe só na Resposta</div>
+  <div class="legend-item"><span class="chip chip-alerta">⚠️ ATENÇÃO</span> Ponto crítico</div>
+</div>
+
+<div class="wrap">
+<table>
+<thead>
+  <tr>
+    <th class="th-clausula">Cláusula</th>
+    <th class="th-aspecto">Aspecto</th>
+    <th class="th-vf">Versão Original (VF)</th>
+    <th class="th-resp">Resposta Bruno Morais</th>
+    <th class="th-status">Status</th>
+  </tr>
+</thead>
+<tbody>
+
+<!-- QUALIFICAÇÃO DAS PARTES -->
+<tr class="section-row"><td colspan="5">I – QUALIFICAÇÃO DAS PARTES</td></tr>
+<tr>
+  <td class="td-clausula">Preâmbulo</td>
+  <td class="td-aspecto">Identificação da CONTRATADA</td>
+  <td class="td-vf val-igual">Efeito Empreendedor Treinamentos Ltda — CNPJ 29.387.713/0001-31</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">Preâmbulo</td>
+  <td class="td-aspecto">Identificação da CONTRATANTE</td>
+  <td class="td-vf val-igual">Campos variáveis ({{NOME}}, {{CNPJ}}, etc.)</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+
+<!-- OBJETO -->
+<tr class="section-row"><td colspan="5">I – DO OBJETO</td></tr>
+<tr>
+  <td class="td-clausula">1.1</td>
+  <td class="td-aspecto">Objeto do contrato</td>
+  <td class="td-vf val-igual">Prestação de serviços de "Mentoria" com foco em vendas online no Mercado Livre</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">1.2</td>
+  <td class="td-aspecto">Metodologias exclusivas</td>
+  <td class="td-vf val-igual">Metodologias exclusivas; obrigação de aplicar as estratégias é da CONTRATANTE</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+
+<!-- SERVIÇOS -->
+<tr class="section-row"><td colspan="5">II – DOS SERVIÇOS</td></tr>
+<tr>
+  <td class="td-clausula">2.1</td>
+  <td class="td-aspecto">Participação no grupo de mentoria</td>
+  <td class="td-vf val-igual">7 meses a partir da assinatura</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">2.1</td>
+  <td class="td-aspecto">Acompanhamento individual (WhatsApp)</td>
+  <td class="td-vf val-igual">7 meses, encontros online agendados</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">2.1</td>
+  <td class="td-aspecto">Acesso às gravações</td>
+  <td class="td-vf val-igual">Enquanto o contrato estiver vigente</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">2.1</td>
+  <td class="td-aspecto">Treinamentos "Efeito+"</td>
+  <td class="td-vf val-igual">12 meses ou enquanto ativo</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">2.1</td>
+  <td class="td-aspecto">Suporte e grupo WhatsApp</td>
+  <td class="td-vf val-igual">Horário comercial; grupo privativo com mentor e equipe CX</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">2.1</td>
+  <td class="td-aspecto">Sessões de mentoria em grupo com especialistas</td>
+  <td class="td-vf val-igual">Sessões semanais; CONTRATADA pode alterar datas/especialistas</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">2.1</td>
+  <td class="td-aspecto">Exclusão de responsabilidade (escopo, hardware/software, terceiros)</td>
+  <td class="td-vf val-igual">Sem responsabilidade por fora do escopo, hardware/software, instabilidades externas</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">2.5.1</td>
+  <td class="td-aspecto">Consultoria Platinum (acompanhamento estratégico individual)</td>
+  <td class="td-vf val-igual">Consultor certificado; foco em performance, algoritmo e estrutura Platinum</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">2.6</td>
+  <td class="td-aspecto">Entregáveis mínimos (reunião mensal, suporte 24h, plataforma, diagnóstico)</td>
+  <td class="td-vf val-igual">Previstos nos itens a) a e)</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">2.6.1 a 2.6.1.2</td>
+  <td class="td-aspecto">Substituição do consultor + transição + prorrogação por interrupção</td>
+  <td class="td-vf val-igual">Presente em ambos — transição formal, prorrogação automática se interrupção &gt; 7 dias</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">2.6.1.3</td>
+  <td class="td-aspecto">Qualificação do substituto</td>
+  <td class="td-vf val-igual">Previsto — qualificação equivalente ou superior</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">2.6.1.4</td>
+  <td class="td-aspecto">Continuidade do suporte na transição</td>
+  <td class="td-vf val-igual">Previsto — CONTRATANTE não pode ficar sem suporte durante a transição</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">2.6.4.1</td>
+  <td class="td-aspecto">Duração mínima da reunião mensal</td>
+  <td class="td-vf val-neutro"><em>Não especificada</em></td>
+  <td class="td-resp val-novo">Mínimo 60 minutos por reunião</td>
+  <td class="td-status"><span class="chip chip-novo">NOVO</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">2.6.4.2</td>
+  <td class="td-aspecto">Prazo de retorno ao CONTRATANTE</td>
+  <td class="td-vf val-neutro"><em>Previsto na 2.6b como entregável geral</em></td>
+  <td class="td-resp val-novo">Reforçado como obrigação explícita do consultor (24h)</td>
+  <td class="td-status"><span class="chip chip-novo">NOVO</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">2.6.4.3</td>
+  <td class="td-aspecto">Ausência do consultor</td>
+  <td class="td-vf val-neutro"><em>Não previsto nesta granularidade</em></td>
+  <td class="td-resp val-novo">Substituto obrigatório se ausência &gt; 5 dias úteis consecutivos</td>
+  <td class="td-status"><span class="chip chip-novo">NOVO</span></td>
+</tr>
+
+<!-- OBRIGAÇÕES -->
+<tr class="section-row"><td colspan="5">III – DAS OBRIGAÇÕES DA CONTRATANTE</td></tr>
+<tr>
+  <td class="td-clausula">3.1 a 3.6</td>
+  <td class="td-aspecto">Todas as obrigações do CONTRATANTE</td>
+  <td class="td-vf val-igual">Fornecer informações, participar de reuniões, pagar, manter sigilo</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+
+<!-- RESCISÃO / GARANTIA -->
+<tr class="section-row"><td colspan="5">IV – DA RESCISÃO E GARANTIA DE RESULTADOS</td></tr>
+<tr>
+  <td class="td-clausula">4.1 / 4.2</td>
+  <td class="td-aspecto">Exceções à rescisão imotivada (falência, força maior)</td>
+  <td class="td-vf val-igual">Falência, calamidade, caso fortuito e força maior</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">4.3.1 / 4.4.1</td>
+  <td class="td-aspecto">Compromisso de garantia (restituição integral)</td>
+  <td class="td-vf val-igual">Restituição integral em até 12 meses se não houver resultado</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">4.3.2 / 4.4.2</td>
+  <td class="td-aspecto">Presença mínima em aulas ao vivo</td>
+  <td class="td-vf val-igual">75%</td>
+  <td class="td-resp val-alerta">100% — praticamente inacessível</td>
+  <td class="td-status"><span class="chip chip-alerta">⚠️ ATENÇÃO</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">4.3.2 / 4.4.2</td>
+  <td class="td-aspecto">Presença mínima em encontros em grupo</td>
+  <td class="td-vf val-igual">75%</td>
+  <td class="td-resp val-alerta">100% — praticamente inacessível</td>
+  <td class="td-status"><span class="chip chip-alerta">⚠️ ATENÇÃO</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">4.3.2 / 4.4.2</td>
+  <td class="td-aspecto">Demais condições da garantia (tarefas, suporte, estratégias)</td>
+  <td class="td-vf val-igual">Execução de tarefas, uso do suporte, implementação das estratégias</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">4.3.3 / 4.4.3</td>
+  <td class="td-aspecto">Prazo para solicitar a garantia</td>
+  <td class="td-vf val-igual">7 dias após o fim dos 12 meses</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">4.3.4 / 4.4.4</td>
+  <td class="td-aspecto">Prazo para restituição pela CONTRATADA</td>
+  <td class="td-vf val-igual">30 dias após análise e confirmação</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">4.3.5 / 4.4.5</td>
+  <td class="td-aspecto">Definição de "resultado mensurável"</td>
+  <td class="td-vf val-igual">Objetivos pactuados no início e formalizados no Termo de Adesão</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">Numeração interna</td>
+  <td class="td-aspecto">Código das subcláusulas de garantia</td>
+  <td class="td-vf val-igual">4.3.1, 4.3.2, 4.3.3…</td>
+  <td class="td-resp val-dif">4.4.1, 4.4.2, 4.4.3… (erro formal — pula 4.3.x)</td>
+  <td class="td-status"><span class="chip chip-dif">ALTERADO</span></td>
+</tr>
+
+<!-- PRAZO -->
+<tr class="section-row"><td colspan="5">V – DO PRAZO</td></tr>
+<tr>
+  <td class="td-clausula">5.1</td>
+  <td class="td-aspecto">Vigência inicial</td>
+  <td class="td-vf val-igual">12 meses</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">5.1</td>
+  <td class="td-aspecto">Marco inicial do prazo</td>
+  <td class="td-vf val-igual">"a partir da <strong>reunião de</strong> onboarding" (preciso)</td>
+  <td class="td-resp val-dif">"a partir do onboarding" (ambíguo — sem mencionar "reunião")</td>
+  <td class="td-status"><span class="chip chip-dif">ALTERADO</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">Numeração interna</td>
+  <td class="td-aspecto">Subcláusulas da seção V</td>
+  <td class="td-vf val-igual">5.2, 5.3, 5.4</td>
+  <td class="td-resp val-dif">5.3, 5.4, 5.5 (o 5.2 foi pulado — erro formal)</td>
+  <td class="td-status"><span class="chip chip-dif">ALTERADO</span></td>
+</tr>
+
+<!-- PAGAMENTO -->
+<tr class="section-row"><td colspan="5">VI – DO PREÇO E CONDIÇÕES DE PAGAMENTO</td></tr>
+<tr>
+  <td class="td-clausula">6.1a</td>
+  <td class="td-aspecto">Valor à vista</td>
+  <td class="td-vf val-dif">R$ 22.000,00 (extenso com erro: "vinte e dois reais")</td>
+  <td class="td-resp val-dif">R$ 22.000,00 (extenso corrigido: "vinte e um mil reais")</td>
+  <td class="td-status"><span class="chip chip-dif">ALTERADO</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">6.1b</td>
+  <td class="td-aspecto">Total parcelado declarado</td>
+  <td class="td-vf val-igual">R$ 24.000,00</td>
+  <td class="td-resp val-igual">R$ 24.000,00</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">6.1b</td>
+  <td class="td-aspecto">Valor de cada parcela</td>
+  <td class="td-vf val-igual">R$ 3.428,57 × 7 = R$ 24.000 ✅</td>
+  <td class="td-resp val-alerta">R$ 2.000,00 × 7 = R$ 14.000 ⚠️ Contradição interna!</td>
+  <td class="td-status"><span class="chip chip-alerta">⚠️ ATENÇÃO</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">6.1b</td>
+  <td class="td-aspecto">Número de parcelas</td>
+  <td class="td-vf val-igual">7 parcelas mensais sem juros</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">6.1.1</td>
+  <td class="td-aspecto">Cláusula de desconto promocional</td>
+  <td class="td-vf val-igual">Desconto intransferível e não cumulativo</td>
+  <td class="td-resp val-novo">Expandida: campos variáveis {{VALOR BRUTO}}, {{DESCONTO}}, {{VALOR FINAL}}, {{FORMA DE PAGAMENTO}} — mais transparência</td>
+  <td class="td-status"><span class="chip chip-novo">NOVO</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">6.1.1 / 6.1.2</td>
+  <td class="td-aspecto">Plataformas de pagamento (Hotmart, Vindi, GURU)</td>
+  <td class="td-vf val-igual">Previsto; sem responsabilidade da CONTRATADA por encargos de terceiros</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+
+<!-- INADIMPLÊNCIA -->
+<tr class="section-row"><td colspan="5">VII – DA SUSPENSÃO POR INADIMPLÊNCIA</td></tr>
+<tr>
+  <td class="td-clausula">7.1</td>
+  <td class="td-aspecto">Notificação antes da suspensão</td>
+  <td class="td-vf val-igual">10 dias corridos para regularização</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">7.2</td>
+  <td class="td-aspecto">Suspensão e negativação</td>
+  <td class="td-vf val-igual">Possível negativação nos órgãos de proteção ao crédito</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">7.3</td>
+  <td class="td-aspecto">Responsabilidade pelos valores durante suspensão</td>
+  <td class="td-vf val-igual">Suspensão não exime do pagamento</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">7.4</td>
+  <td class="td-aspecto">Multa moratória por atraso</td>
+  <td class="td-vf val-igual">5% + juros de 1% ao mês pro rata die</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">7.5</td>
+  <td class="td-aspecto">Reembolso geral de valores já pagos</td>
+  <td class="td-vf val-igual">Não há reembolso de valores já utilizados</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">7.5.1</td>
+  <td class="td-aspecto">Cálculo em rescisão antecipada (pag. à vista)</td>
+  <td class="td-vf val-igual">Base: preço cheio; saldo retido; devolução em 5 dias úteis</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">7.6</td>
+  <td class="td-aspecto">Recalculo do desconto em rescisão antecipada</td>
+  <td class="td-vf val-dif">Meses usados × preço negociado; saldo devolvido em 30 dias</td>
+  <td class="td-resp val-alerta">Meses usados × preço cheio (sem desconto); desconto perdido como penalidade</td>
+  <td class="td-status"><span class="chip chip-alerta">⚠️ ATENÇÃO</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">7.7</td>
+  <td class="td-aspecto">Destino do saldo remanescente após rescisão</td>
+  <td class="td-vf val-dif">Devolvido ao CONTRATANTE em até 30 dias</td>
+  <td class="td-resp val-alerta">Retido pela CONTRATADA — sem previsão de devolução</td>
+  <td class="td-status"><span class="chip chip-alerta">⚠️ ATENÇÃO</span></td>
+</tr>
+
+<!-- RESCISÃO IMOTIVADA -->
+<tr class="section-row"><td colspan="5">VIII – DA RESCISÃO CONTRATUAL DE FORMA IMOTIVADA</td></tr>
+<tr>
+  <td class="td-clausula">8.1 / 8.2</td>
+  <td class="td-aspecto">Exceções e tolerância</td>
+  <td class="td-vf val-igual">Falência, calamidade, força maior; tolerância não implica novação</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+
+<!-- CONFIDENCIALIDADE -->
+<tr class="section-row"><td colspan="5">IX – DA CONFIDENCIALIDADE E SIGILO</td></tr>
+<tr>
+  <td class="td-clausula">9.1 a 9.6</td>
+  <td class="td-aspecto">Toda a cláusula de sigilo</td>
+  <td class="td-vf val-igual">Sigilo por 5 anos pós-contrato; abrange toda informação confidencial; penalidade por violação</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+
+<!-- LGPD -->
+<tr class="section-row"><td colspan="5">X – DA PROTEÇÃO DE DADOS PESSOAIS (LGPD)</td></tr>
+<tr>
+  <td class="td-clausula">10.1 / 10.1.1</td>
+  <td class="td-aspecto">Conformidade com LGPD e legislação aplicável</td>
+  <td class="td-vf val-igual">Declaração de conformidade com LGPD, Marco Civil, CDC, Código Civil</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+
+<!-- DISPOSIÇÕES GERAIS -->
+<tr class="section-row"><td colspan="5">XI – DISPOSIÇÕES GERAIS</td></tr>
+<tr>
+  <td class="td-clausula">11.1</td>
+  <td class="td-aspecto">Ausência de vínculo trabalhista</td>
+  <td class="td-vf val-igual">Sem subordinação ou vínculo empregatício</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">11.2</td>
+  <td class="td-aspecto">Natureza do contrato</td>
+  <td class="td-vf val-igual">Empresarial e educacional; regido pelo Código Civil</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">11.3</td>
+  <td class="td-aspecto">Capacidade jurídica das partes</td>
+  <td class="td-vf val-igual">Declaração de regularidade e poderes societários</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">11.4 / 11.4.1</td>
+  <td class="td-aspecto">Validade da assinatura eletrônica</td>
+  <td class="td-vf val-igual">Contrato eletrônico válido como título executivo extrajudicial (art. 784 CPC)</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">11.5 a 11.5.3</td>
+  <td class="td-aspecto">Proibição de aliciamento de colaboradores</td>
+  <td class="td-vf val-igual">Proibição por 2 anos pós-contrato; multa de 100% do valor total</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">11.6</td>
+  <td class="td-aspecto">Tolerância não implica novação</td>
+  <td class="td-vf val-igual">Previsto</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+<tr>
+  <td class="td-clausula">11.7</td>
+  <td class="td-aspecto">Foro eleito</td>
+  <td class="td-vf val-igual">Comarca de Santos/SP</td>
+  <td class="td-resp val-igual">Idêntico</td>
+  <td class="td-status"><span class="chip chip-igual">IGUAL</span></td>
+</tr>
+
+</tbody>
+</table>
+</div>
+
+<p class="foot">Análise gerada com base na leitura integral dos dois documentos. Não substitui parecer jurídico.</p>
+
+</body>
+</html>
